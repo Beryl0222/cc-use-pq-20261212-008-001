@@ -1,0 +1,10 @@
+<log>
+<reservation class="class-a" created="85" id="app-one" learner="pupil-one" seats="4" session="training"/>
+<weather calibrator="meter-z" clarity="79" from="100" id="clear-noon" telescope="sky-one" to="160"/>
+<lecturer class="class-a" educator="tutor-one" from="109" id="course-teacher-a" scope="capture" to="190"/>
+<lecturer class="class-a" educator="tutor-two" from="109" id="course-teacher-b" scope="session" to="190"/>
+<capture from="110" id="moon" image="c86e00657132b69342d355ba069b18a1a9814205f26895495093738bb03b3e79" session="training" signal="72" to="119">月海 &amp; 土星 🌙</capture>
+<audit at="170" id="readback-class" observer="tutor-two" outcome="accepted" snapshot="91da4a46df8348e539f296fa1e7b00d4f0d335802ce565d1681870935188e4d3" target="training"/>
+<audit at="122" id="readback-moon" observer="tutor-one" outcome="accepted" snapshot="417f2bd76b8b5fcc0f5be1db0b858edbadfc0bf788c985738912ca88a6557afb" target="moon"/>
+<session class="class-a" id="training" limit="5" region="north" starts="100" telescope="sky-one" until="160"/>
+</log>

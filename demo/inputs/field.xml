@@ -1,0 +1,5 @@
+<log>
+<capture from="110" id="moon" image="c86e00657132b69342d355ba069b18a1a9814205f26895495093738bb03b3e79" session="training" signal="72" to="119">月海 &amp; 土星 🌙</capture>
+<weather calibrator="meter-z" clarity="79" from="100" id="clear-noon" telescope="sky-one" to="160"/>
+<capture continues='training' note='claims continuation, no own id'>接边片段 &#x1F319;</capture>
+<capture id='lost-tail' session='training' from='150' to='158' signal='80' image='fb7bc555057ed1b3dd3857a35679e58abe2443265b1971b2de2a8b06d9dcc936'>尾段星雲 �

@@ -1,0 +1,42 @@
+{
+  "ready": true,
+  "xml": "<log>\n<reservation class=\"class-a\" created=\"85\" id=\"app-one\" learner=\"pupil-one\" seats=\"4\" session=\"training\"/>\n<weather calibrator=\"meter-z\" clarity=\"79\" from=\"100\" id=\"clear-noon\" telescope=\"sky-one\" to=\"160\"/>\n<lecturer class=\"class-a\" educator=\"tutor-one\" from=\"109\" id=\"course-teacher-a\" scope=\"capture\" to=\"190\"/>\n<lecturer class=\"class-a\" educator=\"tutor-two\" from=\"109\" id=\"course-teacher-b\" scope=\"session\" to=\"190\"/>\n<capture from=\"110\" id=\"moon\" image=\"c86e00657132b69342d355ba069b18a1a9814205f26895495093738bb03b3e79\" session=\"training\" signal=\"72\" to=\"119\">月海 &amp; 土星 🌙</capture>\n<audit at=\"170\" id=\"readback-class\" observer=\"tutor-two\" outcome=\"accepted\" snapshot=\"91da4a46df8348e539f296fa1e7b00d4f0d335802ce565d1681870935188e4d3\" target=\"training\"/>\n<audit at=\"122\" id=\"readback-moon\" observer=\"tutor-one\" outcome=\"accepted\" snapshot=\"417f2bd76b8b5fcc0f5be1db0b858edbadfc0bf788c985738912ca88a6557afb\" target=\"moon\"/>\n<session class=\"class-a\" id=\"training\" limit=\"5\" region=\"north\" starts=\"100\" telescope=\"sky-one\" until=\"160\"/>\n</log>",
+  "bytes": 1061,
+  "digest": "6487b289e0a3ea1204230b2577b293e2920230b82e988a300f4a7ce990cc3e67",
+  "certificate": "32edffd2f48b4dfae9bf2aefd9fd78310d23122ae28471ef1a5119ad0ce9b7f7",
+  "intended": [
+    {
+      "id": "app-one",
+      "kind": "reservation"
+    },
+    {
+      "id": "clear-noon",
+      "kind": "weather"
+    },
+    {
+      "id": "course-teacher-a",
+      "kind": "lecturer"
+    },
+    {
+      "id": "course-teacher-b",
+      "kind": "lecturer"
+    },
+    {
+      "id": "moon",
+      "kind": "capture"
+    },
+    {
+      "id": "readback-class",
+      "kind": "audit"
+    },
+    {
+      "id": "readback-moon",
+      "kind": "audit"
+    },
+    {
+      "id": "training",
+      "kind": "session"
+    }
+  ],
+  "scope": "training"
+}
